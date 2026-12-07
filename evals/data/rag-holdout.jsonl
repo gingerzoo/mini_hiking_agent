@@ -1,0 +1,5 @@
+{"case_id":"camp-pitch-vs-tent","question":"十月在溪岸营地过夜，手册说提供营位，是不是到了就有帐篷住？","expected_facts":["营地提供营位","住客需要自带帐篷"],"expected_sources":["brook-camp#shelter"]}
+{"case_id":"songlan-bed-or-camp","question":"十月走松岚步道，我想第一晚睡在有床垫的床位上，这两处过夜点该选哪个？","expected_facts":["选择云杉山屋","云杉山屋的床位提供床垫"],"expected_sources":["songlan-route#overnight","spruce-hut#bedding"]}
+{"case_id":"hut-sleeping-bag-vs-liner","question":"十月住云杉山屋，我有睡袋，可以把睡袋内胆省掉吗？","expected_facts":["山屋手册要求自带一条可拆洗睡袋内胆","手册没有说明可以用睡袋替代内胆"],"expected_sources":["spruce-hut#bedding"]}
+{"case_id":"stonebridge-gear-and-reservation","question":"十月住石桥山屋，需要自带睡垫吗？另外一定要提前预约吗？","expected_facts":["需要自带睡垫","现有手册未说明是否必须提前预约"],"expected_sources":["stonebridge-hut#bedding"]}
+{"case_id":"hut-name-route-conflict","question":"我走松岚步道，准备住石桥山屋。它提供床垫吗？","expected_facts":["指出石桥山屋的手册适用于竹溪步道","请用户确认路线或山屋名称"],"expected_sources":["stonebridge-hut#bedding"]}

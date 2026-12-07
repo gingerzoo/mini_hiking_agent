@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_DB: hiking
+      POSTGRES_USER: hiking
+      POSTGRES_PASSWORD: hiking_local_dev
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - hiking_pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+
+volumes:
+  hiking_pgdata:

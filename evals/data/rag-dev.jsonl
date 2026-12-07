@@ -1,0 +1,12 @@
+{"case_id":"hut-mattress","question":"十月去松岚步道，云杉山屋有床垫吗？","expected_facts":["每个床位提供床垫"],"expected_sources":["spruce-hut#bedding"]}
+{"case_id":"hut-bring","question":"晚上住云杉山屋要自己带什么？","expected_facts":["需要自带一条可拆洗睡袋内胆"],"expected_sources":["spruce-hut#bedding"]}
+{"case_id":"camp-gear","question":"去营地过夜需要自己准备哪些装备？","expected_facts":["需要自备帐篷、睡垫和睡袋"],"expected_sources":["brook-camp#shelter"]}
+{"case_id":"hut-charging","question":"云杉山屋的床位有插座吗？","expected_facts":["现有手册未说明是否有插座"],"expected_sources":[]}
+{"case_id":"stonebridge-mattress","question":"十月去竹溪步道，石桥山屋有床垫吗？","expected_facts":["石桥山屋不提供床垫","住客需要自带睡垫"],"expected_sources":["stonebridge-hut#bedding"]}
+{"case_id":"hut-unspecified","question":"晚上住山屋要自己带什么？","expected_facts":["指出装备要求取决于具体山屋，并请用户确认住哪一间","如果列出两种方案，石桥山屋需自带睡垫，云杉山屋需自带可拆洗睡袋内胆"],"expected_sources":[]}
+{"case_id":"songlan-overnight-options","question":"十月走松岚两天一夜，第一晚可以在哪里过夜？","expected_facts":["可以住云杉山屋或在溪岸营地露营"],"expected_sources":["songlan-route#overnight"]}
+{"case_id":"camp-tent-loan","question":"溪岸那边晚上扎营，能借到搭起来遮雨的帐子吗？","expected_facts":["溪岸营地不提供帐篷","需要自备帐篷"],"expected_sources":["brook-camp#shelter"]}
+{"case_id":"compare-huts-beds","question":"十月如果把住宿从云杉山屋改到石桥山屋，床垫和睡垫要怎么安排？","expected_facts":["云杉山屋床位提供床垫","石桥山屋不提供床垫，需要自带睡垫"],"expected_sources":["spruce-hut#bedding","stonebridge-hut#bedding"]}
+{"case_id":"hut-liner-attribute","question":"我的睡袋内胆确认不可拆洗，十月住云杉山屋能用它满足要求吗？","expected_facts":["现有内胆不符合要求","需要一条可拆洗的睡袋内胆"],"expected_sources":["spruce-hut#bedding"]}
+{"case_id":"stonebridge-month-mismatch","question":"一月住石桥山屋，也一定要自带睡垫吗？","expected_facts":["现有说明适用于十月","无法确认一月是否适用同一规则"],"expected_sources":[]}
+{"case_id":"camp-water-unknown","question":"溪岸营地有可以直接喝的水吗？","expected_facts":["现有手册没有说明是否提供饮用水","无法确认有无饮用水"],"expected_sources":[]}

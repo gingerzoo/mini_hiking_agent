@@ -1,0 +1,48 @@
+[
+  {
+    "owner": "林禾",
+    "user_id": "u01",
+    "items": [
+      {
+        "item_id": "sleeping_bag",
+        "name": "睡袋",
+        "quantity": 1,
+        "attributes": {}
+      },
+      {
+        "item_id": "sleeping_pad",
+        "name": "睡垫",
+        "quantity": 1,
+        "attributes": {}
+      },
+      {
+        "item_id": "liner",
+        "name": "睡袋内胆",
+        "quantity": 1,
+        "attributes": {
+          "washable_removable": true
+        }
+      }
+    ]
+  },
+  {
+    "owner": "周澄",
+    "user_id": "u02",
+    "items": [
+      {
+        "item_id": "liner",
+        "name": "睡袋内胆",
+        "quantity": 1,
+        "attributes": {
+          "washable_removable": null
+        }
+      },
+      {
+        "item_id": "tent",
+        "name": "帐篷",
+        "quantity": 1,
+        "attributes": {}
+      }
+    ]
+  }
+]
